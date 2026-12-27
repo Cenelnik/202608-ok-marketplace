@@ -2,11 +2,8 @@ plugins {
     kotlin("jvm") apply false
 }
 
-group = "ru.otus.otuskotlin"
+group = "ru.otus.otuskotlin.homework"
 version = "0.0.1"
-repositories{
-    mavenCentral()
-}
 
 subprojects{
     group = rootProject.group
@@ -14,4 +11,8 @@ subprojects{
     repositories{
         mavenCentral()
     }
+}
+
+repositories {
+    mavenCentral()
 }
